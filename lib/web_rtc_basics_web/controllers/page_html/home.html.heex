@@ -1,0 +1,28 @@
+<div class="min-h-screen bg-gray-100 flex flex-col items-center justify-center space-y-8 p-4">
+  <!-- Lobby -->
+  <div
+    id="video-chat-lobby"
+    class="bg-white p-8 rounded shadow-md w-full max-w-md text-center space-y-4"
+  >
+    <h2 class="text-2xl font-semibold text-gray-800">Video Chat Application</h2>
+    <input
+      id="roomName"
+      type="text"
+      placeholder="Enter Room Name"
+      class="w-full px-4 py-2 border rounded focus:outline-none focus:ring focus:border-blue-300"
+    />
+    <button
+      id="join"
+      class="w-full bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition"
+    >
+      Join
+    </button>
+  </div>
+  
+<!-- Video Room -->
+  <div id="video-chat-room" class="flex space-x-4 hidden">
+    <video id="user-video" autoplay muted playsinline class="w-64 h-48 bg-black rounded shadow">
+    </video>
+    <video id="peer-video" autoplay playsinline class="w-64 h-48 bg-black rounded shadow"></video>
+  </div>
+</div>
